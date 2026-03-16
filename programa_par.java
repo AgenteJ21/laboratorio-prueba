@@ -19,3 +19,4 @@ public class ParOImpar {
         sc.close(); // Cerrar el scanner
     }
 }
+
